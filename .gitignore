@@ -1,0 +1,10 @@
+node_modules/
+server/data/*.sqlite
+server/data/*.sqlite-*
+server/.env
+agent/config.json
+agent/lockbox-agent.exe
+*.log
+dist/
+out/
+.test-tools/

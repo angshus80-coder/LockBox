@@ -1,0 +1,8 @@
+{
+  "deviceId": "device-id",
+  "agentKey": "agent-key",
+  "apiBaseUrl": "http://localhost:3000",
+  "pollIntervalSeconds": 30,
+  "agentVersion": "0.1.0"
+}
+
